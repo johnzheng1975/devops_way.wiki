@@ -1,9 +1,9 @@
 
 ## Precondition
  - Create three EC2 with ubuntu 16.04
- -- 172.31.83.189  (*as seed*)
- -- 172.31.95.138
- -- 172.31.86.35
+   * 172.31.83.189  (*as seed*)
+   * 172.31.95.138
+   * 172.31.86.35
  - Bind security group, to make them can access each other
 ## Setup Single Node Cassandra
 ```
