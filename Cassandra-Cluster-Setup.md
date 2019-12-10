@@ -1,4 +1,4 @@
-# Cassandra Cluster Setup
+
 ## Precondition
  - Create three EC2 with ubuntu 16.04 
  -- 172.31.83.189  (*as seed*)
