@@ -104,8 +104,8 @@ cqlsh> select * from mykeyspace.cyclist_name;
 
 (1 rows)
 ```
-**Refer to**
-[https://www.digitalocean.com/community/tutorials/how-to-run-a-multi-node-cluster-database-with-cassandra-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-run-a-multi-node-cluster-database-with-cassandra-on-ubuntu-14-04)
-[https://www.bmc.com/blogs/setup-cassandra-cluster/](https://www.bmc.com/blogs/setup-cassandra-cluster/)
+**Refer to**:
+* [https://www.digitalocean.com/community/tutorials/how-to-run-a-multi-node-cluster-database-with-cassandra-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-run-a-multi-node-cluster-database-with-cassandra-on-ubuntu-14-04)
+* [https://www.bmc.com/blogs/setup-cassandra-cluster/](https://www.bmc.com/blogs/setup-cassandra-cluster/)
 ## Suggestions or Questions
 - Please mail to john.zheng@hp.com
