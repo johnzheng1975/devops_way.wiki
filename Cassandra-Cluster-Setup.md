@@ -1,6 +1,6 @@
 
 ## Precondition
- - Create three EC2 with ubuntu 16.04 
+ - Create three EC2 with ubuntu 16.04
  -- 172.31.83.189  (*as seed*)
  -- 172.31.95.138
  -- 172.31.86.35
