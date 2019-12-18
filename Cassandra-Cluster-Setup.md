@@ -39,6 +39,11 @@ Change /etc/cassandra/cassandra.yaml as below:
 -   `rpc_address`Set to **127.0.0.1**
 -   `endpoint_snitch`: Prefer use **GossipingPropertyFileSnitch**.
 -   `auto_bootstrap`:  Add **auto_bootstrap: false**
+```
+#Note: In order to support remote access, you can do two more things.
+#  1 Change start_rpc to true
+#  2 Change rpc_address to private IP address of this node. (i.e. **172.31.86.35**)
+```
 ### Step 3 — Start cluster
 ```
 sudo service cassandra start  
