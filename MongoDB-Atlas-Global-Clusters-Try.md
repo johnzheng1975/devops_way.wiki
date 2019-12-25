@@ -2,10 +2,11 @@
 MongoDB enable Global Cluster from 2018, and support 18 regions in AWS now.  
 - It support write-write for different regions, and sync data with low latency.
 - It support data residency for regulatory requirements (like GRPC).
+
 I would like to try and see whether it real works.
 
 ### Create Global Cluster in mongoDB Atlas
-I create a cluster in 3 regions:
+I create a cluster in 3 regions: Virginia/Frankfurt/Singapore 
 ```
 clusterworldwide-shard-0 -- Zone 1 -- 3 Nodes in Virginia,US
 clusterworldwide-shard-00-00-1pqkb.mongodb.net:27017 <Primary>
