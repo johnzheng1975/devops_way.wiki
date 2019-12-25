@@ -100,7 +100,7 @@ Shard clusterworldwide-shard-2 at clusterworldwide-shard-2/clusterworldwide-shar
 Totals
  data : 198B docs : 3 chunks : 645
 ```
-### I also test with US and other region, it works just as design.
+### I test more with US and other location, it also works just as design.
 
 ## Welcome Suggestions
 Please feel free to correct me if I am wrong, thanks.
