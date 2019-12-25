@@ -51,17 +51,18 @@ switched to db test
 MongoDB Enterprise mongos> db.try1.find()
 { "_id" : ObjectId("5e032d2e3892bae579e0056c"), "k1" : "v1" }
 ```
-Note that no matter which console I insert, it can be connected in other shard console very sooner.
+I test more, no matter which console I insert, it can be queryed out in other shard(console) very sooner.
 
 ### Try 2: Test Data Sync Between Regions
-**I create another collection "try2", enable "Global Writes" for "try2".
-So, **
+**I create another collection "try2", then enable "Global Writes" for "try2".**
+
+Per design, 
 - If I create document with {"location":"US"}, the data should be saved in US shard only.
 - If I create document with {"location":"GE"}, the data should be saved in German shard only.
 - If I create document with {"location":"SG"}, the data should be saved in Singapore shard only.
 - If I create document with location like GB (England), it will find the nearest shard (German), the data should be saved in German shard only.
 
-Create two record with location DE GB, data saved in German shard only.
+### Create two record with location DE GB, data saved in German shard only.
 ```
 MongoDB Enterprise mongos> db.try2.insert({"location" : "DE", "pid" : "000001", "k1":"v1"})
 WriteResult({ "nInserted" : 1 })
@@ -82,7 +83,7 @@ Totals
  data : 132B docs : 2 chunks : 645
 ```
 
-Create one record with location SG, now this data saved in US shard only.
+### Create one record with location SG, now this data saved in US shard only.
 ```
 MongoDB Enterprise mongos> db.try2.insert({"location" : "SG", "pid" : "000003", "k3":"v3"})
 WriteResult({ "nInserted" : 1 })
@@ -99,7 +100,7 @@ Shard clusterworldwide-shard-2 at clusterworldwide-shard-2/clusterworldwide-shar
 Totals
  data : 198B docs : 3 chunks : 645
 ```
-I also test with US and other region, it works just as design.
+### I also test with US and other region, it works just as design.
 
 ## Welcome Suggestions
 Please feel free to correct me if I am wrong, thanks.
