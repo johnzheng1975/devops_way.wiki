@@ -26,6 +26,7 @@ clusterworldwide-shard-02-02-1pqkb.mongodb.net:27017
 
 ### Try 1: Test Data Sync Between Regions
 **I connect three different cluster (region) with three different console:**
+
 Connect to US Shard, insert a document.
 ```
 ubuntu@ip-10-200-224-19:~$ mongo "mongodb://clusterworldwide-shard-00-00-1pqkb.mongodb.net:27016/test" --ssl --authenticationDatabase admin  --username  dev-test --password 
@@ -100,5 +101,8 @@ Totals
 ```
 I also test with US and other region, it works just as design.
 
+## Welcome Suggestions
+Please feel free to correct me if I am wrong, thanks.
+
 ## Others
-Please feel free to correct me if I am wrong, also welcome any suggestions, thanks.
+AWS aurora(SQL DB) and dynamicdb (NoSQL DB) also support global clusters well now. 
