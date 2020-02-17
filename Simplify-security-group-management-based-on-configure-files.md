@@ -1,4 +1,3 @@
-# Simplify security group management based on conf file
 ## Challenge
 There are lots of security group on AWS, they may change frequently per customers' requirements. This bring boring workload for devops. Also, manual management is easily to typo, and forget to recover.
 ## Solution
