@@ -12,7 +12,7 @@ Jack home,101.86.4.233
 $ ls
 handle_sg.py  frequentChangingConf.csv  runHandle.sh
 
-#crntab -e
+#crontab -e
 # m h  dom mon dow   command
 * * * * *  /../runHandle.sh >> /root/runHanleAndCommit.log
 ```
