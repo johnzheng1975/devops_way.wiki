@@ -46,7 +46,8 @@ spec:
 ```
   For loadBalancerSourceRanges under spec, make kubernetes generate security group, this is used for general and stable security group rules.
 
-  For aws-load-balancer-extra-security-groups under annotations, it will use an extra security group managed by yourself. This is used for manage the frequently changing security group rules, it is changed based on conf file. Note that you need allow this secruity group to access all ports of kubernetes nodes.
+  For aws-load-balancer-extra-security-groups under annotations, it will use an extra security group managed by yourself. This is used for manage the frequently changing security group rules, it is changed based on conf file. 
+Note that you need allow this secruity group to access all ports of kubernetes nodes.
 ### Application Load Balancer Example
 For application load balancer created by kubernetes ingress, you can configure as below:
 ```
