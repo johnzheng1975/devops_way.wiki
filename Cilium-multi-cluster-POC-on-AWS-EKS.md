@@ -184,7 +184,7 @@ spec:
   }
   ```
   
-- Global service, point to the pods cluster two clusters
+- Global service, point to the pods cross two clusters
   You can implement this through add `io.cilium/global-service: "true"` in annotations.
   ```
   # Deploy in cluster1
@@ -193,7 +193,7 @@ spec:
   # Deploy in cluster2
   kubectl apply -f https://raw.githubusercontent.com/cilium/cilium/1.7.1/examples/kubernetes/clustermesh/global-service-example/cluster2.yaml
   
-  # Access the service, you can get response from pods which are in different clsuters
+  # Access the service, you can get response from pods which are in different clusters
   tryc3@ip-172-31-0-31:~/clustermesh-tools$ k exec -ti x-wing-5db7fc5c8f-2xhxj -- curl rebel-base
   {"Galaxy": "Alderaan", "Cluster": "Cluster-2"}
   tryc3@ip-172-31-0-31:~/clustermesh-tools$ k exec -ti x-wing-5db7fc5c8f-2xhxj -- curl rebel-base
@@ -223,7 +223,7 @@ spec:
 
 
 ## Concern/ Need Improve
-I think this is may focus on POC, not ready to production enviroment.
+I think this is may focus on POC, still need improve for production environment.
 1. etcd nodes operated by the etcd-operator will not use persistent storage. Once the etcd cluster looses quorum, the etcd cluster is automatically re-created by the cilium-etcd-operator. Cilium will automatically recover and re-create all state in etcd. This operation can take couple of seconds `John: may take even 10 minutes to recovery after all kube-system pods restart` and may cause minor disruptions as ongoing distributed locks are invalidated and security identities have to be re-allocated. 
 (http://docs.cilium.io/en/stable/gettingstarted/k8s-install-etcd-operator/#limitations)
 2. The cilium pod may unhealthy, or cannot join in clustermesh sometimes, until you restart it manually.
