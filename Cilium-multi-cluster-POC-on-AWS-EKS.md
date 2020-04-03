@@ -137,7 +137,7 @@ spec:
   ```
   kubectl -n kube-system apply -f clustermesh.yaml
   ```
-- Restart all pods for cilium, cilium-operator
+- Restart all pods for cilium, cilium-operator, cilium-etcd, etcd-operator, coredns
   ```
   kubectl -n kube-system delete pods --all
   ```
@@ -224,7 +224,7 @@ spec:
 
 ## Concern/ Need Improve
 I think this is may focus on POC, not ready to production enviroment.
-1. etcd nodes operated by the etcd-operator will not use persistent storage. Once the etcd cluster looses quorum, the etcd cluster is automatically re-created by the cilium-etcd-operator. Cilium will automatically recover and re-create all state in etcd. This operation can take couple of seconds `John: may take 10 - 40 minutes to recovery after all pods restart` and may cause minor disruptions as ongoing distributed locks are invalidated and security identities have to be re-allocated. 
+1. etcd nodes operated by the etcd-operator will not use persistent storage. Once the etcd cluster looses quorum, the etcd cluster is automatically re-created by the cilium-etcd-operator. Cilium will automatically recover and re-create all state in etcd. This operation can take couple of seconds `John: may take even 10 minutes to recovery after all kube-system pods restart` and may cause minor disruptions as ongoing distributed locks are invalidated and security identities have to be re-allocated. 
 (http://docs.cilium.io/en/stable/gettingstarted/k8s-install-etcd-operator/#limitations)
 2. The cilium pod may unhealthy, or cannot join in clustermesh sometimes, until you restart it manually.
 
