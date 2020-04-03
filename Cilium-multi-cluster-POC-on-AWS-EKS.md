@@ -184,7 +184,7 @@ spec:
   }
   ```
   
-- Global service, point to the pods cross two clusters
+- Support global service, point to the pods cross two clusters. 
   You can implement this through add `io.cilium/global-service: "true"` in annotations.
   ```
   # Deploy in cluster1
