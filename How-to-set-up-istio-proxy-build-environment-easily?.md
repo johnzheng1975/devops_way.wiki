@@ -52,3 +52,30 @@ make build
 echo 'Bazel Tests'
 make test
 ```
+
+## Installation Steps
+- Step 1: Checkout the exact code of Istio-proxy (tag: 1.4.6)
+- Step 2: Get build image from ..\istioproxy1.4\.bazelrc , pull the image
+  - A bit strange: -ubuntu is not showed in code at all. However, we need add it manually.
+    ``` 
+    docker pull envoyproxy/envoy-build-ubuntu@sha256:3ca8acc35fdb57ab26e1bb5f9488f37095f45acd77a12602510410dbefa00b58     
+    ```
+- Step 3: Run and enter container
+  ```
+  docker run -it --name hi envoyproxy/envoy-build-ubuntu@sha256:3ca8acc35fdb57ab26e1bb5f9488f37095f45acd77a12602510410dbefa00b58  
+  ```
+- Step 4: pull the code and go to 1.4.6 tag
+  ```
+  git clone https://github.com/istio/proxy.git
+  git tag -l
+  git checkout 1.4.6
+  ```
+- Step 5: Run “make lint”  (Why need this? Refer proxy-presubmit.sh)
+- Step 6: Add “/root/clang/bin” in path  (Why need this? Refer to scripts\check-style.sh )
+  ```
+  vi .bashra
+  #Add ` export PATH="$PATH:/root/clang/bin"`
+  source .bashrc
+  ```
+- Step 7: Run “make build”
+
