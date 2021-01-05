@@ -53,7 +53,7 @@ MongoDB Enterprise mongos> db.try1.find()
 ```
 I test more, no matter which console I insert, it can be queryed out in other shard(console) very sooner.
 
-### Try 2: Test Data Sync Between Regions
+### Try 2: Test Data No Sync Between Regions
 **I create another collection "try2", then enable "Global Writes" for "try2".**
 
 Per design, 
