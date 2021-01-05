@@ -83,7 +83,7 @@ Totals
  data : 132B docs : 2 chunks : 645
 ```
 
-### Create one record with location SG, now this data saved in US shard only.
+### Create one record with location Singpore, now this data saved in Singpore shard only.
 ```
 MongoDB Enterprise mongos> db.try2.insert({"location" : "SG", "pid" : "000003", "k3":"v3"})
 WriteResult({ "nInserted" : 1 })
