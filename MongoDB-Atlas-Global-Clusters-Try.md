@@ -24,7 +24,7 @@ clusterworldwide-shard-02-01-1pqkb.mongodb.net:27017
 clusterworldwide-shard-02-02-1pqkb.mongodb.net:27017 
 ```
 
-### Try 1: Test Data Sync Between Regions
+### Try 1: Test Data without location
 **I connect three different cluster (region) with three different console:**
 
 Connect to US Shard, insert a document.
@@ -53,7 +53,7 @@ MongoDB Enterprise mongos> db.try1.find()
 ```
 I test more, no matter which console I insert, it can be queryed out in other shard(console) very sooner.
 
-### Try 2: Test Data No Sync Between Regions
+### Try 2: Test Data with location
 **I create another collection "try2", then enable "Global Writes" for "try2".**
 
 Per design, 
