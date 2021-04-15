@@ -17,7 +17,7 @@ Use Jmeter send https://oauth-int.xxx.io/oauth/v1/health on one EC2 (IP: 1.2.3.4
 #### Test results:
 - Fail after 4500 requests (Not 3000) successful, delay 1 min 30s after transaction arrive 3000.
 - When fail with 403, both "hpbp-int.xxx.io" and "oauth-int.xxx.io" return 403 although hpbp-int.xxx.io has not been accessed at all in last 5 minutes. This is because WAF limiation will be a sum of all ALB combined on it.
-- When request from jmeter fail with 403, the requests from other IP are still fine.  
+- When request from jmeter (1.2.3.4) fail with 403, the requests from other IP are still fine.  
 - The fail will return 200, 2 minutes later after no access
 
 ## Further implementation
