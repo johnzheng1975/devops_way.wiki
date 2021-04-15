@@ -12,9 +12,9 @@ We have one WAF aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee, binding to two api server 
 ### AWS Console
 Create a rate-limit rule - 3000 requests in a five-minute period.
 ### Testing
-Test Process:
+#### Test Process:
 Use Jmeter send https://oauth-int.xxx.io/oauth/v1/health on one EC2 (IP: 1.2.3.4), 15TPS continually.
-Test results:
+#### Test results:
 - Fail after 4500 requests (Not 3000) successful, delay 1 min 30s after transaction arrive 3000.
 - When fail with 403, both "hpbp-int.xxx.io" and "oauth-int.xxx.io" return 403 although hpbp-int.xxx.io has not been accessed at all in last 5 minutes. This is because WAF limiation will be a sum of all ALB combined on it.
 - When request from jmeter fail with 403, the requests from other IP are still fine.  
