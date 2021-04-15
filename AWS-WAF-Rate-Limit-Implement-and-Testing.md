@@ -21,7 +21,7 @@ Use Jmeter send https://oauth-int.xxx.io/oauth/v1/health on one EC2 (IP: 1.2.3.4
 - The fail will turn back to 200, 2 minutes later after no new access
 
 ## Further implementation
-Since another EKS cluster will access these two api server largly, we should exclude this EKS's IP for this WAF rate limit. This EKS has one nats ip: 2.2.2.2 
+Another EKS cluster will access these two api server largely, this is our own server and we should exclude this EKS's IP for this WAF rate limit. This EKS has one nats ip: 2.2.2.2 
 ### AWS Console
 Modify a rate-limit rule - 3000 requests in a five-minute period, add one more conditions, and IP set not in "2.2.2.2"
 ### Test result
