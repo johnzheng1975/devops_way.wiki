@@ -5,6 +5,7 @@ Document this is useful. Here is my process about creating a python odbc layer f
 
 ## Refer
 https://gist.github.com/jangaraj/2888e960a4f2e199278e82cc866019cc#file-pyodbc-unixodbc-lambda-layer
+Note that there may exists defect (libmsodbcsql-17.7.so.2.1)
 
 ## Create awsliunx pod
 ```
