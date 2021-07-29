@@ -1,4 +1,3 @@
-# How to build a layer for lambda
 
 ## Purpose
 The lib for lambda is not enough, it is complex and easy to fail to handle, comparing with simple aws liunx. 
