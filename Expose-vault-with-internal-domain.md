@@ -10,7 +10,7 @@ So, I tried to
 1. Put vault into istio mesh
 2. Enable mtls for vault 8200 port
 
-Unfortunally, 8200 port is not only for accessing vault key/value, but also requried when injected pod start, or some unkonwn cases.
+unfortunally, 8200 port is not only for accessing vault key/value, but also requried when injected pod start, or some unkonwn cases.
 
 During my testing, even accessing key/value seems good, some error still raise in vault agent log. This may bring unpredictable risk.
 
@@ -116,5 +116,5 @@ Note: Unnecessary use of -X or --request, GET is already inferred.
 ### Is this securer?
 Answer: Yes, getting vault value is using https.
 
-### What if some client still using servicename.namespacename:8200 to get vaule？
+### What if some client still using servicename.namespacename:8200 to get value？
 Answer: We need highlight this rule to clients (applications). Besides this, we can use envoyfilter to block such access.
