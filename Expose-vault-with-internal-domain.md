@@ -116,5 +116,5 @@ Note: Unnecessary use of -X or --request, GET is already inferred.
 ### Is this securer?
 Answer: Yes, getting vault vaule is using https.
 
-### What if some client sitll using servicename.namespacename:8200 to get vaule？
+### What if some client still using servicename.namespacename:8200 to get vaule？
 Answer: We need highlight this rule to clients (applications). Besides this, we can use envoyfilter to block such access.
