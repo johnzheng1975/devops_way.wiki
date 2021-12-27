@@ -10,7 +10,7 @@ So, I tried to
 1. Put vault into istio mesh
 2. Enable mtls for vault 8200 port
 
-unfortunally, 8200 port is not only for accessing vault key/value, but also requried when injected pod start, or some unkonwn cases.
+Unfortunally, 8200 port is not only for accessing vault key/value, but also requried when injected pod start, or some unkonwn cases.
 
 During my testing, even accessing key/value seems good, some error still raise in vault agent log. This may bring unpredictable risk.
 
