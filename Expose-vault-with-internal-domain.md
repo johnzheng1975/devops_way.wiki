@@ -70,7 +70,7 @@ spec:
 ### Test result
 ```
 npcore2@ip-172-20-223-79:~/tmp$ k exec -ti -n temp nginx -- bash
-root@nginx:/# curl -H "X-Vault-Token: s.ARg4ICmMo9iysiDteqHqhFwA"  -X GET -k https://vault-dev-perf.xxx.io/v1/hpbp-status/secrets -v
+root@nginx:/# curl -H "X-Vault-Token: s.xxxxxxxxxxx"  -X GET -k https://vault-dev-perf.xxx.io/v1/hpbp-status/secrets -v
 Note: Unnecessary use of -X or --request, GET is already inferred.
 *   Trying 10.106.130.191:443...
 * Connected to vault-dev-perf.xxx.io (10.106.130.191) port 443 (#0)
@@ -100,7 +100,7 @@ Note: Unnecessary use of -X or --request, GET is already inferred.
 > Host: vault-dev-perf.xxx.io
 > User-Agent: curl/7.74.0
 > Accept: */*
-> X-Vault-Token: s.ARg4ICmMo9iysiDteqHqhFwA
+> X-Vault-Token: s.xxxxxxxxx
 > 
 * Mark bundle as not supporting multiuse
 < HTTP/1.1 200 OK
@@ -109,7 +109,7 @@ Note: Unnecessary use of -X or --request, GET is already inferred.
 < Date: Mon, 27 Dec 2021 04:06:28 GMT
 < Content-Length: 585
 < 
-{"request_id":"a28aa86b-7fc2-f4ef-96b4-5a611e2f230b","lease_id":"","renewable":false,"lease_duration":2764800,"data":{"awsAccessKey":"AKIA3VNPS6MEQM2A2TPG","awsAccessToken":"MeBGsIZEPUA7v1rnEVUtJjdJ6mAXVPNtAHzILPkP","clientId":"f7f3cba4-b598-4a72-a7b1-5adb171c4680","clientSecret":"uM7i0LstYLzeYXRPgy92SzWnZYzlGD_XQlAD4-ENKCmH3hc2Q9bmks4qNnljc5x4","mongoUri":"mongodb+srv://hpbp-dev-status:EbWc43rOha73GWw@global0.t8s5e.mongodb.net/hpbp-dev-status?retryWrites=true","pagerDutyToken":"kcpEPgvx4jzzVw1fCxwM","redisToken":"4GyJx3QYCPqBT2s1"},"wrap_info":null,"warnings":null,"auth":null}
+{"request_id":"a28aa86b-7fc2-f4ef-96b4-5a611e2f230b","lease_id":"","renewable":false,"lease_duration":2764800,"data":{"awsAccessKey":"xxxxxx","awsAccessToken":"xxxxxxxxxxx","clientId":"f7f3cba4-b598-4a72-a7b1-5adb171c4680","clientSecret":"xxxx-xxxx","mongoUri":"mongodb+srv://hpbp-dev-:xxxx@xxx.xxx.mongodb.net/hpbp-dev-status?retryWrites=true","pagerDutyToken":"xxxx","redisToken":"xxxx"},"wrap_info":null,"warnings":null,"auth":null}
 * Connection #0 to host vault-dev-perf.xxx.io left intact
 ```
 
